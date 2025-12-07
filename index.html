@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HangoutBot — Terms of Service</title>
+  <meta name="description" content="Terms of Service for HangoutBot — Hangout's official moderation and automation bot." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#7dd3fc;--text:#e6eef6}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,Segoe UI,system-ui,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    .container{max-width:980px;margin:48px auto;padding:28px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border-radius:14px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#04263a}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0 22px;color:var(--muted)}
+    nav.toc{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+    nav.toc a{padding:8px 12px;background:rgba(255,255,255,0.02);border-radius:8px;color:var(--accent);text-decoration:none;font-size:14px}
+    section{margin-top:18px}
+    h2{margin:0 0 8px;font-size:18px}
+    h3{margin:18px 0 8px;font-size:15px}
+    article.card{padding:18px;background:rgba(255,255,255,0.01);border-radius:10px}
+    ul{margin:8px 0 12px 18px}
+    .muted{color:var(--muted);font-size:13px}
+    footer{margin-top:26px;border-top:1px solid rgba(255,255,255,0.03);padding-top:14px;color:var(--muted);font-size:13px}
+    .meta{display:flex;gap:12px;flex-wrap:wrap}
+    @media (max-width:640px){.container{margin:20px;padding:18px}.logo{width:52px;height:52px}}
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <header>
+      <div class="logo" aria-hidden>HB</div>
+      <div>
+        <h1>HangoutBot — Terms of Service</h1>
+        <p class="lead">Effective date: <strong>December 7, 2025</strong>. These Terms of Service ("Terms") govern your use of HangoutBot — Hangout's official moderation and automation bot.</p>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Table of contents">
+      <a href="#acceptance">Acceptance</a>
+      <a href="#service">Service</a>
+      <a href="#data">Data & Privacy</a>
+      <a href="#user-resp">User Responsibilities</a>
+      <a href="#prohibited">Prohibited Uses</a>
+      <a href="#liability">Liability</a>
+      <a href="#termination">Termination</a>
+      <a href="#changes">Changes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <article class="card" id="acceptance" aria-labelledby="acceptance-heading">
+      <h2 id="acceptance-heading">1. Acceptance of Terms</h2>
+      <p>By enabling, inviting, or using HangoutBot ("the Bot") in any Discord server, you agree to these Terms. If you do not agree, do not add or use the Bot.</p>
+      <h3>Who may use the Bot</h3>
+      <p class="muted">You must be at least 13 years old (or older if your country requires) and have authority to install and operate bots in a Discord server to use HangoutBot.</p>
+    </article>
+
+    <article class="card" id="service" aria-labelledby="service-heading">
+      <h2 id="service-heading">2. The Service</h2>
+      <p>HangoutBot provides moderation, automation, logging, and utility features intended to streamline staff work in Discord communities.</p>
+      <ul>
+        <li><strong>Moderation:</strong> automod, mute/ban/timeouts integration hooks.</li>
+        <li><strong>Logging:</strong> message, moderation action audit logs, join/leave events (configurable).</li>
+        <li><strong>Customization:</strong> punishments, filters, role-sync, and command permissions.</li>
+        <li><strong>Utilities:</strong> reminders, polls, server info, and small games/tools.</li>
+      </ul>
+      <p class="muted">Features may vary over time. Certain features require appropriate Discord permissions and role configuration to work correctly.</p>
+    </article>
+
+    <article class="card" id="data" aria-labelledby="data-heading">
+      <h2 id="data-heading">3. Data & Privacy</h2>
+      <p>HangoutBot accesses and processes the following types of data to operate:</p>
+      <ul>
+        <li>Server metadata (server name, ID, roles, channels) — used to configure and run features.</li>
+        <li>User metadata (usernames, IDs, roles) — used for moderation and logging.</li>
+        <li>Messages and attachments — only when logging or when features (like automod) require it.</li>
+      </ul>
+      <h3>How we use data</h3>
+      <ul>
+        <li>To provide bot functionality and to respond to commands.</li>
+        <li>To store moderation logs and configuration settings for each server.</li>
+        <li>To debug and improve the Bot's performance.</li>
+      </ul>
+      <h3>Retention and deletion</h3>
+      <p class="muted">Data retention periods vary by data type. Server owners or administrators can request deletion of server-specific data by contacting the maintainer (see Contact below). Certain automated backups or logs may persist for operational reasons for up to 90 days unless otherwise requested.</p>
+      <h3>Third parties & Discord</h3>
+      <p>HangoutBot integrates with Discord and may rely on third-party services (hosting providers, analytics providers, etc.). These parties have access only to the data necessary to provide the service. HangoutBot does not sell personal data.</p>
+    </article>
+
+    <article class="card" id="user-resp" aria-labelledby="user-resp-heading">
+      <h2 id="user-resp-heading">4. User Responsibilities</h2>
+      <p>As a person who installs or uses HangoutBot you agree to:</p>
+      <ul>
+        <li>Use the Bot lawfully and in accordance with Discord's Terms of Service and Community Guidelines.</li>
+        <li>Ensure you have the authority to install and configure the Bot on servers where you enable it.</li>
+        <li>Configure the Bot's permissions responsibly — avoid granting administrator privileges unless required.</li>
+        <li>Keep your server members informed if the Bot logs messages or personal data as part of moderation or analytics.</li>
+      </ul>
+    </article>
+
+    <article class="card" id="prohibited" aria-labelledby="prohibited-heading">
+      <h2 id="prohibited-heading">5. Prohibited Uses</h2>
+      <p>Do not use HangoutBot for:</p>
+      <ul>
+        <li>Harvesting personal data for sale or transfer.</li>
+        <li>Stalking, doxxing, or targeted harassment.</li>
+        <li>Distributing malware or facilitating illegal activity.</li>
+        <li>Automated account creation, scraping or other abusive behaviour against Discord or third-party services.</li>
+      </ul>
+      <p class="muted">If we determine a server is using the Bot for prohibited purposes, the Bot's functionality for that server may be limited or disabled.</p>
+    </article>
+
+    <article class="card" id="liability" aria-labelledby="liability-heading">
+      <h2 id="liability-heading">6. Disclaimers & Liability</h2>
+      <p>HangoutBot is provided "as-is" without warranties of any kind. While we aim for reliable performance, uptime is not guaranteed.</p>
+      <p class="muted">To the maximum extent permitted by applicable law, the maintainer is not liable for:</p>
+      <ul>
+        <li>Indirect, incidental, special, consequential, or punitive damages arising from your use of the Bot.</li>
+        <li>Loss of data, profit, or goodwill resulting from using or being unable to use the Bot.</li>
+        <li>Actions taken by server staff using the Bot's moderation features.</li>
+      </ul>
+      <p>Some jurisdictions do not allow the exclusion of certain warranties or liabilities; if such laws apply, some of the above limitations may not apply to you.</p>
+    </article>
+
+    <article class="card" id="termination" aria-labelledby="termination-heading">
+      <h2 id="termination-heading">7. Suspension & Termination</h2>
+      <p>We reserve the right to temporarily or permanently disable HangoutBot for a server or user if there is a violation of these Terms, abuse, or a legal obligation. Server owners may uninstall the Bot at any time via Discord.</p>
+      <h3>Data on termination</h3>
+      <p class="muted">Upon termination for cause, we may retain logs and relevant data for a reasonable period to investigate abuse or comply with legal obligations.</p>
+    </article>
+
+    <article class="card" id="changes" aria-labelledby="changes-heading">
+      <h2 id="changes-heading">8. Changes to these Terms</h2>
+      <p>We may update these Terms occasionally. Significant changes will be posted here with a new "Effective date". Continued use after the effective date constitutes acceptance of the updated Terms.</p>
+    </article>
+
+    <article class="card" id="legal" aria-labelledby="legal-heading">
+      <h2 id="legal-heading">9. Governing Law</h2>
+      <p>These Terms are governed by the laws of the maintainer's jurisdiction, except where local law requires otherwise. If any provision is found unenforceable, the remaining provisions remain in effect.</p>
+    </article>
+
+    <article class="card" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">10. Contact</h2>
+      <p>If you have questions, requests to delete data, or believe these Terms have been violated, please contact the maintainer:</p>
+      <ul>
+        <li>Discord: <code>HangoutBot#7361</code></li>
+        <li>Email: <a href="mailto:innovyzen@gmail.com">innovyzen@gmail.com</a></li>
+      </ul>
+      <p class="muted">If you are a server owner and need to request deletion of server data, include your server ID and proof of ownership in the request.</p>
+    </article>
+
+    <footer>
+      <div class="meta">
+        <div>© <strong>HangoutBot</strong> — Hangout. All rights reserved.</div>
+        <div>Effective date: December 7, 2025</div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
